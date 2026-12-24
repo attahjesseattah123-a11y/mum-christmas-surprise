@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#050d25">
+  <title>Christmas Surprise for Mum</title>
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ctext y='.88em' font-size='90'%3E%E2%9C%A6%3C/text%3E%3C/svg%3E">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="sky" aria-hidden="true">
+    <div class="star-field star-field-distant"></div>
+    <div class="star-field star-field-near"></div>
+    <canvas id="fireworks" aria-hidden="true"></canvas>
+    <div class="horizon"></div>
+  </div>
+
+  <main class="opening" id="opening" aria-labelledby="greeting">
+    <section class="welcome" id="welcome" hidden aria-labelledby="greeting">
+      <div class="intro-copy">
+        <p class="eyebrow">A winter night, lit just for you</p>
+        <h1 id="greeting">Merry Christmas, Mum ❤️</h1>
+        <p class="subtitle">This Christmas, I have something special to share with you. Something that comes straight from my heart.</p>
+      </div>
+      <div class="next-step" id="next-step" hidden>
+        <button id="message-button" type="button" aria-controls="letter" aria-expanded="false">Open My Christmas Wishes ❤️</button>
+      </div>
+    </section>
+
+    <article class="letter-card" id="letter" aria-labelledby="letter-title" tabindex="-1" hidden>
+      <div class="letter-decoration" aria-hidden="true">✦ &nbsp; ✧ &nbsp; ✦</div>
+      <p class="letter-kicker">A Christmas letter</p>
+      <h2 id="letter-title">To My Dearest Mum ❤️</h2>
+      <div class="letter-copy">
+        <p>My Dearest Mum,</p>
+        <p>Merry Christmas, Mummy.</p>
+        <p>Sometimes, I honestly struggle to find the right words to describe how much you mean to me. I know I may not always express it, and perhaps I don't say it as often as I should, but I want you to know that I love you deeply.</p>
+        <p>You mean more to me than words can ever fully explain. I am grateful to God for giving me a mother like you.</p>
+        <p>I know that sometimes your words can be difficult for me to hear. But as I grow older, I am beginning to understand that behind many of those words is a mother who cares, worries, protects, and wants the very best for her child. I may not understand everything immediately, but I know your love is behind so much of what you do.</p>
+        <p>Mum, I don't want this Christmas message to be just another collection of beautiful words. I want it to mean something. I want my actions in the coming days, months, and years to reflect the love and appreciation I have for you.</p>
+        <p>I want to take my life more seriously. I want to put God first and pay more attention to my spiritual life. I don't want to become someone who pursues money, possessions, or unnecessary things at the expense of what truly matters.</p>
+        <p>I want to focus on my education, study hard, grow in wisdom, and become someone you can genuinely be proud of. I know the journey ahead will require discipline, patience, and determination, and I pray God gives me the strength to remain focused.</p>
+        <p>I also want to become a good example to my siblings. I want to be a light that helps guide their path, someone they can look up to, and someone who contributes positively to our family.</p>
+        <p>I haven't forgotten your words, Mum. I also haven't forgotten that dream you shared with me about choosing wood over iron. I will keep it in my heart, and I trust God to guide me as I continue on my journey.</p>
+        <p>I thank God for you, for Dad, and for my two wonderful siblings. Family is one of the greatest gifts God has given me, and I never want to take that blessing for granted.</p>
+        <p>My prayer for you this Christmas is that God grants you good health, peace of mind, renewed strength, happiness, and many more beautiful years. May He reward your sacrifices, ease your worries, and fill your heart with joy.</p>
+        <p>Mum, I may not have everything figured out yet, and I may still have a lot to learn, but I want you to know that I am trying. I want to grow into someone whose life will make you smile and whose actions will make you feel that your sacrifices were not in vain.</p>
+        <p>Thank you for loving me, correcting me, praying for me, protecting me, and being my mother.</p>
+        <p>I love you, Mummy. More than I probably say, and more than these words can express.</p>
+        <p>Merry Christmas, Mum. ❤️</p>
+        <p>With all my love,<br>Your son,<br>Jesse.</p>
+      </div>
+      <p class="final-greeting">Merry Christmas, Mum ❤️</p>
+    </article>
+    <section class="closing-section" id="closing-section" aria-labelledby="closing-greeting" aria-hidden="true" hidden>
+      <div class="closing-lights" aria-hidden="true">✧ &nbsp; ✦ &nbsp; ✧</div>
+      <p class="closing-declaration">Mum, you are one of God's greatest gifts to me.</p>
+      <h2 id="closing-greeting" class="closing-greeting">Merry Christmas, My Beautiful Mum ❤️</h2>
+      <p class="closing-signoff">With love, always,<br>Your son, Jesse.</p>
+    </section>
+  </main>
+
+  <noscript><p class="noscript">Please enable JavaScript to enjoy the Christmas fireworks.</p></noscript>
+  <script src="script.js"></script>
+</body>
+</html>
